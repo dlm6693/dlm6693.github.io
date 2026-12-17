@@ -6,8 +6,8 @@
 		"prs": 79,
 		"prs_merged": 58,
 		"year": 2026,
-		"contributions_year": 7532,
-		"contributions_all": 9837,
+		"contributions_year": 7548,
+		"contributions_all": 9853,
 		"streak_current": 3,
 		"streak_longest": 24,
 		"years": {
@@ -19,7 +19,7 @@
 			"2023": 147,
 			"2024": 576,
 			"2025": 821,
-			"2026": 7532
+			"2026": 7548
 		},
 		"languages": {
 			"TypeScript": 122246,

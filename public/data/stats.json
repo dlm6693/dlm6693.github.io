@@ -5,9 +5,9 @@
 		"public_repos": 4,
 		"prs": 79,
 		"prs_merged": 58,
-		"year": 2026,
-		"contributions_year": 8252,
-		"contributions_all": 10557,
+		"year": 2027,
+		"contributions_year": 0,
+		"contributions_all": 10570,
 		"streak_current": 5,
 		"streak_longest": 24,
 		"years": {
@@ -19,7 +19,8 @@
 			"2023": 147,
 			"2024": 576,
 			"2025": 821,
-			"2026": 8252
+			"2026": 8265,
+			"2027": 0
 		},
 		"languages": {
 			"TypeScript": 122246,
